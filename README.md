@@ -230,12 +230,6 @@ npm run build
 - Advanced reporting and analytics.
 - Deployment with a live demo.
 
-## 👨‍💻 Author
-
-**Pramdhan Kumar**
-
-- GitHub: [@pream23](https://github.com/pream23)
-- Project Repository: [BugTrail](https://github.com/pream23/BugTrail)
 
 ---
 
