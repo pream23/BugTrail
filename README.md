@@ -60,8 +60,6 @@ BugTrail is a full-stack MERN application designed to simplify software bug trac
 
 ##  Application Screenshots
 
-Add your actual application screenshots inside the `screenshots` folder.
-
 ### Login Page
 <img width="1917" height="1008" alt="image" src="https://github.com/user-attachments/assets/d90bfa99-3b18-470b-b49f-e30d2dfd8d0b" />
 
