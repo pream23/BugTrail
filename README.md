@@ -80,7 +80,7 @@ BugTrail is a full-stack MERN application designed to simplify software bug trac
 <img width="1915" height="915" alt="image" src="https://github.com/user-attachments/assets/97adf55d-76a3-4914-a17f-3d556c572a46" />
 
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
 BugTrail/
@@ -197,7 +197,7 @@ Backend API:
 http://localhost:5000
 ```
 
-## 🧪 Testing
+##  Testing
 
 Backend API integration tests are included in the project.
 
@@ -220,7 +220,7 @@ npm run build
 - Frontend production build: Successful.
 - Core workflows manually tested, including authentication, project creation, bug creation, status updates, comments, and activity history.
 
-## 🔮 Future Improvements
+## Future Improvements
 
 - Email notifications for bug assignments.
 - Real-time updates using Socket.IO.
@@ -229,8 +229,3 @@ npm run build
 - Deployment with a live demo.
 
 
----
-
-⭐ If you find this project useful, consider giving it a star!
-
-**Built with ❤️ using the MERN Stack.**
